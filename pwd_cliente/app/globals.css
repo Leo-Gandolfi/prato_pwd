@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,body{@apply bg-neutral-50 text-neutral-800 dark:bg-neutral-950 dark:text-neutral-100}
+.no-scrollbar::-webkit-scrollbar{display:none}.no-scrollbar{-ms-overflow-style:none;scrollbar-width:none}
+.container{@apply max-w-7xl mx-auto px-3 sm:px-4}
